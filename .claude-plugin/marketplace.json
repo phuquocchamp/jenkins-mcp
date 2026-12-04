@@ -1,0 +1,12 @@
+{
+  "name": "jenkins-mcp",
+  "description": "Marketplace for the jenkins-mcp plugin",
+  "owner": { "name": "phuquocchamp" },
+  "plugins": [
+    {
+      "name": "jenkins-mcp",
+      "source": "./",
+      "description": "Jenkins MCP server and skill: diagnose, watch, trigger and stop builds"
+    }
+  ]
+}

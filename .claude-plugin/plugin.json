@@ -1,0 +1,32 @@
+{
+  "name": "jenkins-mcp",
+  "version": "0.1.0",
+  "description": "Jenkins for Claude: diagnose failed builds, read logs and tests, trigger a build and watch it until a stage fails, through the jenkins-mcp server and the jenkins-mcp skill",
+  "author": {
+    "name": "phuquocchamp"
+  },
+  "homepage": "https://github.com/phuquocchamp/jenkins-mcp",
+  "repository": "https://github.com/phuquocchamp/jenkins-mcp",
+  "keywords": [
+    "jenkins",
+    "ci",
+    "mcp",
+    "pipeline",
+    "build"
+  ],
+  "mcpServers": {
+    "jenkins": {
+      "type": "stdio",
+      "command": "${CLAUDE_PLUGIN_ROOT}/launcher/jenkins-mcp-launch",
+      "args": [],
+      "timeout": 3600000,
+      "env": {
+        "JENKINS_URL": "${JENKINS_URL}",
+        "JENKINS_USER": "${JENKINS_USER}",
+        "JENKINS_API_TOKEN": "${JENKINS_API_TOKEN}",
+        "JENKINS_TIER": "${JENKINS_TIER:-read}",
+        "JENKINS_ALLOWED_JOBS": "${JENKINS_ALLOWED_JOBS:-}"
+      }
+    }
+  }
+}

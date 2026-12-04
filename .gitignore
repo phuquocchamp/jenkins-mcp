@@ -1,0 +1,8 @@
+/target
+*.local
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store
+*.local.md
+/docs/port-plan.html
