@@ -6,6 +6,11 @@ and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+
+### Fixed
+- TLS trusts the system CA store (or the file in `SSL_CERT_FILE`) instead of a list built into the binary, so the server works behind a proxy with its own CA and with an internal CA.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
@@ -19,5 +24,6 @@ and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Claude Code plugin and marketplace, a launcher that downloads the release binary for the plugin version (curl, or `gh` for a private repository), checks its sha256 and caches it.
 - Release workflow: binaries for macOS (arm64, x64), Linux (x64, arm64, musl) and Windows (x64) on each `v*` tag.
 
-[Unreleased]: https://github.com/phuquocchamp/jenkins-mcp/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/phuquocchamp/jenkins-mcp/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/phuquocchamp/jenkins-mcp/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/phuquocchamp/jenkins-mcp/releases/tag/v0.1.0

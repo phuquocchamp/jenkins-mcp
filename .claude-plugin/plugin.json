@@ -1,6 +1,6 @@
 {
   "name": "jenkins-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Jenkins for Claude: diagnose failed builds, read logs and tests, trigger a build and watch it until a stage fails, through the jenkins-mcp server and the jenkins-mcp skill",
   "author": {
     "name": "phuquocchamp"
